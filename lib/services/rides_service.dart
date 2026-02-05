@@ -11,7 +11,7 @@ class RidesService {
 
   static List<Ride> filterByDepature(Location departure) {
     return allRides
-        .where((ride) => ride.departureLocation == departure())
+        .where((ride) => ride.departureLocation == departure)
         .toList();
   }
 }
